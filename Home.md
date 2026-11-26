@@ -7,6 +7,8 @@ when I die, I wish she a side and listen ~~her~~ she's ~~sing~~ song
 
 https://www.youtube.com/watch?v=HX_3w51PtEs
 
+acting like a Al:
+
 
 <img width="899" height="528" alt="image" src="https://github.com/user-attachments/assets/d0603a97-1433-430c-9bb1-f2511267a4e2" />
 
