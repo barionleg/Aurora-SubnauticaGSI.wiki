@@ -1,5 +1,10 @@
 [Welcome to the Aurora-SubnauticaGSI wiki!](https://github.com/barionleg/Aurora-SubnauticaGSI/wiki/Home/)
 
+when I die, I wish she a side and listen ~~her~~ she's ~~sing~~ song
+
+[<img width="367" height="282" alt="image" src="https://github.com/user-attachments/assets/5f43058c-356e-4a1c-bc20-739077ce6524" />
+](https://www.youtube.com/watch?v=Ti1Iae6AcaU)
+
 https://www.youtube.com/watch?v=HX_3w51PtEs
 
 
